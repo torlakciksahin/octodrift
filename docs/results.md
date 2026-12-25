@@ -65,6 +65,22 @@ The added power, in percent of the system noise, at which half of the signals pl
 
 Above 1 kHz the two are equal within the errors. In simulated noise without interference, hyperseti is better there: it finds signals 1.4 to 2.2 times weaker. It needs a wider background estimate than its default for this, or it removes the signals.
 
+## Voyager 1's faint lines
+
+Voyager 1 transmits a carrier with weaker lines at odd multiples of 22.5 kHz on both sides. Each code searched the same six Green Bank scans without being told where the lines are. The table shows how many lines of each pair it found.
+
+| Search | ±22.5 kHz | ±67.5 kHz | ±112.5 kHz | ±157.5 kHz |
+|---|---:|---:|---:|---:|
+| **octodrift**, ON scans added | 2 | 2 | 2 | **1** |
+| octodrift, scan by scan | 2 | 2 | 1 | 0 |
+| hyperseti, jetsum, boxes of 1 to 128 channels | 2 | 2 | 1 | 0 |
+| hyperseti, jetsum, boxes of 1 to 8 channels | 2 | 2 | 0 | 0 |
+| seticore, turboSETI (GPU) | 2 | 0 | 0 | 0 |
+
+The line at +157.5 kHz has S/N 4.4, 3.5 and 4.6 in the three ON scans, too weak to find in any one of them. Added together, it reaches 7.0 sigma. It is above the threshold used here, 6.5 sigma, but below the default of 8. At 6.5 sigma, octodrift also reported one candidate that is not a Voyager line, about what noise should give. The threshold of hyperseti's widest boxes was not calibrated.
+
+These lines are expected from the spacecraft. One target with a few lines is an example, not a measurement of sensitivity.
+
 ## A full real cadence
 
 A search of a full 24 GB cadence at 1.5 GHz left no steady narrow candidates, one pulsed and three wide ones. Those four are most likely interference. Of 2,560 weak test tones planted in the same cadence, 76% were found and passed every check.
