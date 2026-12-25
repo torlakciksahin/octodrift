@@ -23,14 +23,15 @@ It also finds pulsed signals, signals up to 23 kHz wide, and combs of tones that
 
 | | octodrift | Best other code tested |
 |---|---:|---:|
-| Weak tones found in a real ON/OFF cadence, blind test | **729 of 1,120**, 4 false | 335, 1 false; or 429, 45 false |
-| S/N needed per scan in an ON/OFF cadence | **3.8** | 5.9 |
-| S/N needed for a tone that is on 2 of 16 time steps | **8.3** | 17.2 |
+| Weak tones found in a real ON/OFF cadence, blind test | **729 of 1,120**, 4 false | 363, 1 false; or 429, 45 false |
+| S/N needed per scan in an ON/OFF cadence | **3.8** | 5.5 |
+| S/N needed for a tone that is on 2 of 16 time steps | **8.3** | 17.0 |
 | S/N needed for a steady tone in one scan, slow drift | 6.2–6.6 | 6.3–6.7 |
 | S/N needed for a steady tone in one scan, fast drift | 5.9–6.0 | **5.5–5.8** |
-| Time to search 2.15 GB on an RTX 4060 | **0.63 s** | 7.9 s |
+| Power needed for a signal 3 to 23 kHz wide in real ON/OFF data, % of the noise | 0.25–0.38 | 0.27–0.44 |
+| Time to search 2.15 GB on an RTX 4060 | **0.63 s** | 6.6 s |
 
-Lower S/N is better. These are our own measurements; [conditions and caveats](docs/results.md).
+Lower S/N and power are better. These are our own measurements; [conditions and caveats](docs/results.md).
 
 ## Install
 
