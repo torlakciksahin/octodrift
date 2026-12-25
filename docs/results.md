@@ -67,7 +67,7 @@ Above 1 kHz the two are equal within the errors. In simulated noise without inte
 
 ## Voyager 1's faint lines
 
-Voyager 1 transmits a carrier with weaker lines at odd multiples of 22.5 kHz on both sides. Each code searched the same six Green Bank scans without being told where the lines are. The table shows how many lines of each pair it found.
+Voyager 1 transmits a carrier with weaker lines at odd multiples of 22.5 kHz on both sides. Each code searched the same six Green Bank scans without being told where the lines are. The table counts ON/OFF candidates: lines that a search finds in the ON scans, either in each one or added together, and not as strongly in an OFF scan.
 
 | Search | ±22.5 kHz | ±67.5 kHz | ±112.5 kHz | ±157.5 kHz |
 |---|---:|---:|---:|---:|
@@ -77,7 +77,9 @@ Voyager 1 transmits a carrier with weaker lines at odd multiples of 22.5 kHz on 
 | hyperseti, jetsum, boxes of 1 to 8 channels | 2 | 2 | 0 | 0 |
 | seticore, turboSETI (GPU) | 2 | 0 | 0 | 0 |
 
-The line at +157.5 kHz has S/N 4.4, 3.5 and 4.6 in the three ON scans, too weak to find in any one of them. Added together, it reaches 7.0 sigma. It is above the threshold used here, 6.5 sigma, but below the default of 8. At 6.5 sigma, octodrift also reported one candidate that is not a Voyager line, about what noise should give. The threshold of hyperseti's widest boxes was not calibrated.
+The line at +157.5 kHz has S/N 4.4, 3.5 and 4.6 in the three ON scans, too weak to find in any one of them. Added together, it reaches 7.0 sigma. It is above the threshold used here, 6.5 sigma, but below the default of 8. At 6.5 sigma, octodrift also reported one candidate that is not a Voyager line, about what noise should give.
+
+hyperseti with its widest boxes also detects both ±112.5 kHz lines in the first and third ON scan taken alone (S/N 7.0 to 7.5, against a threshold of 6.7 for 0.25 false hits per channel). It misses one of them as an ON/OFF candidate because of a hit of S/N 6.6 near that place in an OFF scan.
 
 These lines are expected from the spacecraft. One target with a few lines is an example, not a measurement of sensitivity.
 
